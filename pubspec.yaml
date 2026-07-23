@@ -1,0 +1,22 @@
+name: flighty_flutter
+description: Pixel-faithful Flutter recreation of the Flighty home screen (Mapbox globe + flight sheet).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  liquid_glass_renderer: ^0.2.0-dev.4
+  mapbox_maps_flutter: ^2.5.0
+  motor: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
